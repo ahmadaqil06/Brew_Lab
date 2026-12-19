@@ -1,0 +1,6 @@
+{
+  "appId": "id.rumah.v60brewlab",
+  "appName": "V60 Brew Lab",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#F5EFE6" }
+}

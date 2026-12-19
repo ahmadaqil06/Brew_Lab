@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">V60 Brew Lab</string>
+    <string name="title_activity_main">V60 Brew Lab</string>
+    <string name="package_name">id.rumah.v60brewlab</string>
+    <string name="custom_url_scheme">id.rumah.v60brewlab</string>
+</resources>
